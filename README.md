@@ -25,3 +25,6 @@ Cada endpoint suporta operações CRUD básicas.
 ## Observações
 - O projeto já inclui Lombok (use a extensão do Lombok no VS Code / adicione annotation processing).
 - Pacote base: com.livraria.projeto
+
+# Projeto Integrado
+https://github.com/wermersonsantoss/projeto-integrado
