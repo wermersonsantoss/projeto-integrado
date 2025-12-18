@@ -1,0 +1,19 @@
+# Java
+/target/
+*.class
+
+# Spring Boot
+*.log
+
+# Node (se tiver)
+/node_modules/
+
+# IDE
+/.idea/
+/.vscode/
+
+# Banco
+*.db
+
+# Sistema
+.DS_Store

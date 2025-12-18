@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Área do Funcionário</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 240px;
+            background: #1e2b38;
+            color: white;
+            height: 100vh;
+            padding-top: 20px;
+        }
+
+        .menu-item {
+            padding: 15px;
+            cursor: pointer;
+        }
+
+        .menu-item:hover {
+            background: #2f4150;
+        }
+
+        .container {
+            padding: 25px;
+            width: 100%;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            margin-top: 8px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 18px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .error {
+            color: red;
+        }
+        body {
+            background-image: url("img/fundo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+    </style>
+    <link rel="icon" href="img/Logo.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="menu-item" onclick="mostrar('atualizar')">Atualizar Usuário</div>
+        <div class="menu-item" onclick="mostrar('deletar')">Deletar Usuário</div>
+        <div class="menu-item" onclick="logout()">Voltar</div>
+    </div>
+
+    <div id="atualizar" class="card" style="display:none;">
+        <div>
+            <h2>Atualizar Usuário</h2>
+
+            <label>Selecione o usuário:</label><br>
+            <select id="selectUsuarios" onchange="selecionarUsuario()">
+                <option value="">-- Selecione --</option>
+            </select>
+
+            <br><br>
+
+            <input id="u_nome" placeholder="Nome">
+            <input id="u_email" placeholder="Email" disabled>
+            <input id="u_tel" placeholder="Telefone">
+            <input id="u_senha" type="password" placeholder="Nova senha">
+
+            <button onclick="atualizarUsuario()">Atualizar</button>
+            <pre id="resAtt"></pre>
+        </div>
+
+    </div>
+
+    <div id="deletar" class="card" style="display:none;">
+        <h2>Excluir Usuário</h2>
+        <div>
+            <label>Selecione o usuário:</label><br>
+            <select id="selectUsuariosDelete" onchange="selecionarUsuarioDelete()">
+                <option value="">-- Selecione --</option>
+            </select>
+
+            <br><br>
+
+            <input id="u_delete_id" placeholder="Id" disabled>
+            <input id="u_delete_nome" placeholder="Nome" disabled>
+            <input id="u_delete_email" placeholder="Email" disabled>
+            <input id="u_delete_tel" placeholder="Telefone" disabled>
+
+            <button onclick="deletarUsuario()">Deletar</button>
+            <pre id="resAtt"></pre>
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/funcionario.js"></script>
+</body>
+
+</html>
